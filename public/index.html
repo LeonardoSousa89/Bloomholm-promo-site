@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <!-- Primary meta tags -->
+    <title>🌱 Bloomholm — Jardim Eterno | game casual, garden mmorpg</title>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Bloomholm — Jardim Eterno: jogo casual inspirado em garden-MMOs. Explore, colete flores, troque com o mercador. Desenvolvido em Salvador, Bahia."
+    />
+    <link rel="canonical" href="https://www.bloomholm.com/" />
+
+    <meta
+      name="keywords"
+      content="garden, mmorpg, game casual, jogo da bahia, game Salvador, Bloomholm, mini game, jardim, relax game"
+    />
+
+    <!-- Mobile -->
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <!-- Robots -->
+    <meta name="robots" content="index,follow" />
+    <meta
+      name="googlebot"
+      content="index,follow,max-snippet:-1,max-image-preview:large"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:site_name" content="Bloomholm" />
+    <meta property="og:title" content="Bloomholm — Jardim Eterno" />
+    <meta
+      property="og:description"
+      content="Jogo casual estilo garden/MMORPG: explore um pequeno vilarejo natural, colha flores e participe de minijogos."
+    />
+    <meta property="og:url" content="https://www.bloomholm.com/" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://www.bloomholm.com/social/social-card.png"
+    />
+    <meta property="og:image:alt" content="Bloomholm — Screenshot" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@bloomholm" />
+    <meta name="twitter:title" content="Bloomholm — Jardim Eterno" />
+    <meta
+      name="twitter:description"
+      content="Jogo casual de jardim / mmorpg leve, criado em Salvador, Bahia. Explore, colete flores e relaxe."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.bloomholm.com/social/social-card.png"
+    />
+
+    <!-- Hreflang (adapte se tiver versões) -->
+    <link rel="alternate" href="https://www.bloomholm.com/" hreflang="pt-br" />
+
+    <style>
+      :root {
+        --ui-bg: #f3f7ef;
+        --accent: #6aa84f;
+        --muted: #7b8a6f;
+        --panel: rgba(255, 255, 255, 0.85);
+        --ad-bg: linear-gradient(145deg, #ffffff 0%, #f0f5ed 100%);
+        --ad-border: #9fc48a;
+        font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+          sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background: var(--ui-bg);
+        color: var(--muted);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+        justify-content: center;
+        text-align: center;
+      }
+
+      header {
+        padding: 40px 20px 10px;
+      }
+      header h1 {
+        color: var(--accent);
+        font-size: 2.5em;
+        text-shadow: 0 0 12px rgba(106, 168, 79, 0.5);
+      }
+      header p {
+        font-size: 1.2em;
+        color: var(--muted);
+        margin-top: 10px;
+      }
+
+      .countdown {
+        background: var(--panel);
+        border: 2px solid var(--accent);
+        border-radius: 14px;
+        padding: 20px 40px;
+        margin: 40px 0;
+        box-shadow: 0 0 20px rgba(106, 168, 79, 0.3);
+      }
+      .countdown h2 {
+        color: var(--accent);
+        font-size: 1.8em;
+        margin-bottom: 10px;
+      }
+      .time {
+        font-size: 2em;
+        font-weight: bold;
+        color: #2b3a26;
+      }
+
+      .gallery {
+        background: var(--ad-bg);
+        border: 3px double var(--ad-border);
+        border-radius: 16px;
+        padding: 20px;
+        margin: 20px auto;
+        width: 90%;
+        max-width: 800px;
+        box-shadow: 0 0 25px rgba(155, 190, 150, 0.3);
+      }
+      .gallery label {
+        display: block;
+        color: var(--muted);
+        margin-bottom: 10px;
+        font-weight: bold;
+      }
+      .gallery img {
+        width: 100%;
+        border-radius: 12px;
+        transition: transform 0.3s ease;
+      }
+      .gallery img:hover {
+        transform: scale(1.02);
+      }
+
+      footer {
+        margin-top: 40px;
+        padding: 20px;
+        font-size: 0.9em;
+        color: var(--muted);
+      }
+
+      @media (max-width: 600px) {
+        header h1 {
+          font-size: 2em;
+        }
+        .countdown h2 {
+          font-size: 1.4em;
+        }
+        .time {
+          font-size: 1.5em;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>🌼 Bloomholm</h1>
+      <p>Nosso Jardim está florescendo... volte em breve!</p>
+    </header>
+
+    <section class="countdown">
+      <h2>O site estará disponível em:</h2>
+      <div class="time" id="timer">30d 00h 00m 00s</div>
+    </section>
+
+    <section class="gallery">
+      <label>🌿 Um vislumbre do que vem por aí:</label>
+      <img src="./assets/Bloomholm prints.png" alt="Prévia de Bloomholm" />
+    </section>
+
+    <footer>© 2025 Bloomholm Possui Todos os Direitos Reservados. 🌸</footer>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Bloomholm — Jardim Eterno",
+        "url": "https://www.bloomholm.com/",
+        "description": "Bloomholm — jogo casual garden/MMORPG: explore um vilarejo natural, colete flores, troque com o mercador. Desenvolvido em Salvador, Bahia.",
+        "applicationCategory": "Game",
+        "operatingSystem": "Web Browser",
+        "author": {
+          "@type": "Organization",
+          "name": "Bloomholm Studio",
+          "url": "https://www.bloomholm.com/"
+        },
+        "image": ["https://www.bloomholm.com/social/social-card.png"]
+      }
+    </script>
+    <script>
+      // Contador regressivo de 30 dias
+      const timerElement = document.getElementById("timer");
+      const now = new Date().getTime();
+      const deadline = now + 30 * 24 * 60 * 60 * 1000; // 30 dias
+
+      const countdown = setInterval(() => {
+        const current = new Date().getTime();
+        const distance = deadline - current;
+
+        if (distance < 0) {
+          clearInterval(countdown);
+          timerElement.textContent = "🌸 O site já está no ar!";
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor(
+          (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+        );
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        timerElement.textContent = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+      }, 1000);
+    </script>
+  </body>
+</html>

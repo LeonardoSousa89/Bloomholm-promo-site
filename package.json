@@ -1,0 +1,46 @@
+{
+    "name": "bloomholm-site",
+    "version": "1.0.0",
+    "description": "🌸 Bloomholm — Jardim Eterno | Jogo casual garden-MMORPG desenvolvido em Salvador, Bahia.",
+    "private": true,
+    "author": {
+        "name": "Leonardo Sousa",
+        "email": "contato@leonardosousa.dev.br",
+        "url": "https://leonardosousa.dev.br"
+    },
+    "scripts": {
+      "dev": "cross-env NODE_ENV=development webpack serve --config webpack.config.js",
+      "build": "cross-env NODE_ENV=production webpack --config webpack.config.js",
+      "start": "node server.js",
+      "analyze": "cross-env NODE_ENV=production ANALYZE=1 webpack --config webpack.config.js"
+    },
+    "devDependencies": {
+      "@babel/core": "^7.26.3",
+      "@babel/preset-env": "^7.26.0",
+      "babel-loader": "^9.2.1",
+      "clean-webpack-plugin": "^4.0.0",
+      "copy-webpack-plugin": "^12.0.2",
+      "cross-env": "^7.0.3",
+      "css-loader": "^7.1.2",
+      "css-minimizer-webpack-plugin": "^6.2.2",
+      "html-webpack-plugin": "^5.6.3",
+      "image-minimizer-webpack-plugin": "^4.1.1",
+      "imagemin": "^9.0.0",
+      "imagemin-mozjpeg": "^10.0.0",
+      "imagemin-pngquant": "^10.0.0",
+      "mini-css-extract-plugin": "^2.9.1",
+      "style-loader": "^4.0.0",
+      "terser-webpack-plugin": "^5.3.11",
+      "webpack": "^5.97.1",
+      "webpack-bundle-analyzer": "^4.10.2",
+      "webpack-cli": "^5.1.4",
+      "webpack-dev-server": "^5.1.0"
+    },
+    "browserslist": [
+      ">0.5%",
+      "last 2 versions",
+      "not dead",
+      "not op_mini all"
+    ]
+  }
+  

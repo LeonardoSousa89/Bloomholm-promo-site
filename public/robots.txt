@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.bloomholm.com/sitemap.xml
+Host: https://www.bloomholm.com
